@@ -1,0 +1,14 @@
+---
+title: JD Labs India
+---
+
+# JD Labs India
+
+Simple Android apps for Indian homes and small businesses. No login, no ads, and your data stays on your phone.
+
+| App | What it does | Privacy policy |
+|---|---|---|
+| Kaamwali Khata | Attendance and salary of household helpers: maid, cook, driver, milkman | [Privacy policy](https://jogendra-india.github.io/jd-labs-apps/kaamwali-khata/privacy/) |
+| KirayaBook | Rent and PG manager for landlords: tenants, rent, receipts, electricity | [Privacy policy](https://jogendra-india.github.io/jd-labs-apps/kirayabook/privacy/) |
+
+Contact: **jogiitr@gmail.com**
